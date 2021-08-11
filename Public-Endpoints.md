@@ -2,19 +2,19 @@
 https://www.example.com/meta.json
 
 # Product
-## All
+### All
 https://www.example.com/products/{handle}.js?limit=250
 
-## Specific
+### Specific
 https://www.example.com/products/{handle}.js   
 https://www.example.com/products/{handle}.json  
 
 # Collection
-## All
+### All
 https://www.example.com/collections.json  
 https://www.example.com/collections/all/products.json  
 
-## Specific
+### Specific
 https://www.example.com/collections/{handle}.json  
 https://www.example.com/collections/{handle}/products.json  
 
