@@ -2,7 +2,7 @@
 https://www.example.com/meta.json
 
 # Product
-https://www.example.com/products/handle.js
+https://www.example.com/products/handle.js  
 https://www.example.com/products/handle.json
 
 # Collection
