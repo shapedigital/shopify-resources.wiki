@@ -28,3 +28,4 @@ https://www.example.com/search/suggest.json?q={query}&resources[type]=product
 https://www.example.com?section_id=header  
 https://www.example.com?sections=header,footer  
 https://www.example.com?sections[]=header&sections[]=footer
+https://www.example.com/products/{handle}?section_id=product-template
