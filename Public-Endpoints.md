@@ -6,8 +6,8 @@ https://www.example.com/meta.json
 https://www.example.com/products/{handle}.js?limit=250
 
 ## Specific
-https://www.example.com/products/{handle}.js
-https://www.example.com/products/{handle}.json
+https://www.example.com/products/{handle}.js   
+https://www.example.com/products/{handle}.json  
 
 # Collection
 ## All
